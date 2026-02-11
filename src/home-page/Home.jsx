@@ -3,7 +3,7 @@ import "./Home.css";
 import loveGif from "../assets/giphy.gif";
 
 
-export default function Valentine() {
+export default function Home() {
   const [response, setResponse] = useState("");
   const [color, setColor] = useState("#e91e63");
   const [yesClicked, setYesClicked] = useState(false);

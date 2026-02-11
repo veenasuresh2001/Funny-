@@ -1,8 +1,8 @@
-import Valentine from "./home-page/home";
+import Home from "./home-page/Home";
 
 function App() {
   return(
-  <Valentine/>
+  <Home/>
   )
 }
 
